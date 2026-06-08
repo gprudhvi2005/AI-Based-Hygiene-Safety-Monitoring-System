@@ -1,0 +1,55 @@
+# ============================================================
+# AI-Based Hygiene & Safety Monitoring System — .gitignore
+# ============================================================
+
+# ── Model Weights (large binaries — download separately) ─────
+*.pt
+*.pth
+*.onnx
+*.engine
+*.tflite
+
+# ── Python Cache ─────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+
+# ── Jupyter Notebook Checkpoints ─────────────────────────────
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# ── Dataset (place locally, do not commit raw images) ────────
+dataset/
+data/
+
+# ── YOLO / MLflow Run Artifacts ──────────────────────────────
+runs/mlflow/
+# Keep runs/detect/ training plots but not weights
+runs/detect/**/weights/
+
+# ── Virtual Environments ─────────────────────────────────────
+venv/
+.venv/
+env/
+.env
+ENV/
+
+# ── PDF Reports / Presentations ──────────────────────────────
+*.pdf
+
+# ── OS & Editor Files ────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+.idea/
+.vscode/
+
+# ── Miscellaneous ─────────────────────────────────────────────
+*.log
+*.tmp
+dist/
+build/
+*.egg-info/

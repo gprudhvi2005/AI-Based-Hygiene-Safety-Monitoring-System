@@ -1,0 +1,36 @@
+# Dataset paths (relative to project root — place your dataset under dataset/)
+train: dataset/images/train
+val: dataset/images/val
+test: dataset/images/test
+nc: 30
+names:
+- apron
+- gloves
+- haircap
+- mask
+- mask_improperly
+- no_apron
+- no_cap
+- no_gloves
+- no_mask
+- cockroach
+- fly
+- rat
+- shrimp
+- fresh_apple
+- fresh_banana
+- fresh_bellpepper
+- fresh_carrot
+- fresh_cucumber
+- fresh_mango
+- fresh_orange
+- fresh_potato
+- rotten_apple
+- rotten_banana
+- rotten_carrot
+- rotten_cucumber
+- rotten_mango
+- rotten_orange
+- rotten_potato
+- rotten_tomato
+- rottenbellpepper
